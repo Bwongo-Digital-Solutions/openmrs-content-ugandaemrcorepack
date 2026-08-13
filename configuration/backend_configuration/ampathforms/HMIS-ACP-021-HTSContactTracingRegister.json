@@ -91,7 +91,7 @@
                     }
                   },
                   {
-                    "concept": "902e30a1-2d10-4e92-8f77-784b6677109a",
+                    "concept": "dca24744-30ab-102d-86b0-7a5022ba4115",
                     "label": "4 - Pre-ART, not started ART",
                     "hide": {
                       "hideWhenExpression": "contactTracingCategory !== '7521c6a6-fa5b-4ad3-9561-352e150388bf'"
@@ -598,7 +598,7 @@
               "id": "contactNumber",
               "questionOptions": {
                 "rendering": "text",
-                "concept": "274d3000-9012-46c5-a4a7-fbf1cd3cf748"
+                "concept": "159635AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
               },
               "validators": []
             },
@@ -900,7 +900,7 @@
               "id": "contactEncounterOutcome",
               "questionOptions": {
                 "rendering": "select",
-                "concept": "cf4d7296-3f81-4ea3-8669-8bf5cc050d12",
+                "concept": "c3a62ca3-3810-4833-82b6-17f164b1ee09",
                 "answers": [
                   {
                     "concept": "07b01959-749b-4ffb-a8ac-b859f6fa79f9",
@@ -941,7 +941,7 @@
               "id": "otherContactEncounterOutcome",
               "questionOptions": {
                 "rendering": "text",
-                "concept": "46b9f21d-4bcd-4d5d-9cc3-e0873782f4ab",
+                "concept": "583537a4-9876-4560-a66e-1a62ec672658",
                 "conceptMappings": [],
                 "answers": []
               },
@@ -1046,7 +1046,7 @@
               "id": "otherCaseClosureStatus",
               "questionOptions": {
                 "rendering": "text",
-                "concept": "f82c1618-93d6-4c58-a2c3-b4872cf144a",
+                "concept": "f82c1618-93d6-4c58-a2c3-b4872cf144ad",
                 "conceptMappings": [],
                 "answers": []
               },
